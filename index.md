@@ -2,7 +2,7 @@ Support — Steady: Chart Scanner
 
 Need help with Steady, found a bug, or want to request account/data deletion?
 
-• Email: [YOUR_SUPPORT_EMAIL]
+• Email: steadyquestions@gmail.com
 • Response time: Usually within 48 hours
 
 Common Topics
