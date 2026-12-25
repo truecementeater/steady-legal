@@ -1,26 +1,27 @@
-Privacy Policy — Steady: Chart Scanner
-Last updated: December 25, 2026
+# Privacy Policy — Steady: Chart Scanner
 
-Steady: Chart Scanner ("Steady", "we", "our") is a trading journal and AI chart-analysis tool. This policy explains what data we collect, how we use it, and your rights.
+**Last updated:** December 25, 2026
 
-1. Information We Collect
-• Account Data: Your email address and authentication credentials used to create and secure your account via Supabase.
-• Journal & App Data: Trade logs, PnL entries, setup/mistake tags, custom pre-trade rules, and notes you choose to save.
-• Uploaded Chart Screenshots: Images you upload are processed solely to generate your requested AI chart analysis and are stored/handled securely as part of your account workflow.
+Steady: Chart Scanner ("Steady") respects your privacy. This policy explains how data is handled when you use the app.
 
-2. How We Use Your Information
-• To provide, maintain, and sync your trading journal, calendar, and rule-tracking features.
-• To generate AI-powered educational observations from the chart screenshots you submit.
-• To respond to support requests and improve app reliability.
+## 1. No Accounts Required
+Steady does not require user registration, login, or personal account creation.
 
-3. Data Storage & Third-Party Services
-We use Supabase for secure authentication and database storage, and third-party AI APIs to process chart scan requests. We do not sell, rent, or trade your personal data to advertisers or data brokers.
+## 2. Local Data Storage
+All journal entries, trade records, trading rules, and saved chart images are stored **locally on your device**. We do not have access to this data and do not sync it to external servers.
 
-4. Data Retention & Account Deletion
-You can delete your trades, journal entries, and account at any time. To request full deletion of your account and associated data, contact us at [YOUR_SUPPORT_EMAIL].
+## 3. Chart Analysis Processing
+When you initiate a chart scan, the image you choose is securely transmitted to our backend API solely to perform AI-powered chart analysis and return the result to your device. We do not sell, rent, or permanently store your uploaded images on our servers.
 
-5. Financial Disclaimer
-Steady is an educational and journaling tool only. It does not provide financial, investment, or trading advice.
+## 4. Data Deletion
+You can permanently delete all locally stored data at any time inside the app by tapping the **Settings (gear) icon** in the Scanner tab and selecting **Delete All Data**. Deleting the app also removes all local data.
 
-6. Contact
-If you have questions about this Privacy Policy, email us at: steadyquestions@gmail.com
+## 5. Third-Party Services
+Our backend uses cloud infrastructure and AI processing services to execute chart analysis requests. These services are bound to process data only as needed to fulfill the scan request.
+
+## 6. Children's Privacy
+Steady is not intended for use by children under 13, and we do not knowingly collect personal information from children.
+
+## 7. Contact
+If you have questions about this Privacy Policy, contact us at:  
+**Email:** steadyquestions@gmail.com
